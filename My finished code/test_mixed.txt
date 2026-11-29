@@ -1,0 +1,11 @@
+Apple apple.
+Banana?
+The quick brown fox jumps over the lazy dog.
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789
+Special chars: !@#$%^&*()_+-=[]{}|;:',.<>?/~`
+Repeated: aaaaabbbbbccccc
+Tabs	and	spaces   mixed   together
+This line has trailing spaces
+One more line to make sure everything works!
