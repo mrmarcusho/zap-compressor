@@ -11,8 +11,8 @@ note is the README I submitted with the assignment)
    Tufts University in Spring 2026, in about 15 hours. zap compresses a
    text file into a smaller file using Huffman coding, and unzap turns
    the compressed file back into the exact original text. The original
-   assignment description belongs to the course staff, so it is not
-   posted here; I am happy to provide it on request.
+   assignment description is included in this repository as
+   "Assignment description.pdf".
 
    What the course staff provided ("Starter code" folder):
    - HuffmanTreeNode.h and HuffmanTreeNode.o: the node class used to
