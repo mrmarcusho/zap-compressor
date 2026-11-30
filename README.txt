@@ -14,7 +14,7 @@ note is the README I submitted with the assignment)
    assignment description is included in this repository as
    "Assignment description.pdf".
 
-   What the course staff provided ("Starter code" folder):
+   What the course staff provided ("zap_startercode" folder):
    - HuffmanTreeNode.h and HuffmanTreeNode.o: the node class used to
      build the Huffman tree, plus a comparator for the priority queue.
      Staff gave us only the header and a pre-compiled .o file.
@@ -28,7 +28,7 @@ note is the README I submitted with the assignment)
      testing, and a reference implementation that ran only on the
      course server.
 
-   What I wrote ("My finished code" folder):
+   What I wrote ("zap_mycode" folder):
    - HuffmanCoder.cpp and the rest of HuffmanCoder.h: the whole
      compression and decompression algorithm: counting character
      frequencies, building the Huffman tree with a priority queue,
